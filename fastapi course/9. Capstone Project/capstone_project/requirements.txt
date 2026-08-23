@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+joblib
+redis
+python-dotenv
+python-jose[cryptography]
+pydantic-settings
+prometheus-fastapi-instrumentator
